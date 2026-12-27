@@ -49,6 +49,7 @@
 - [Cephable](https://cephable.com/)
 - [Challenge 2: Assistive Tech](https://hackaday.io/contest/190152-supplyframe-designlab-2023-hackaday-prize/log/216918-challenge-2-assistive-tech?mibextid=Zxz2cZ)
 - [Coding accessibility: Disability as catalyst for creativity](https://github.com/readme/featured/disability-creativity)
+- [KanaPanel, a Japanese comic reader for people with low vision](https://kanapanel.com/)
 - [Personal Voice on iPhone | The Lost Voice | Apple](https://www.youtube.com/watch?v=ra9I0HScTDw)
 - [Sound of Silence: AT&T 5G Helmet | AT&T and Gallaudet University](https://www.youtube.com/watch?v=knGJ0T477UM)
 - [Using technology to open up wilderness trails to people with disabilities](https://www.npr.org/2023/10/11/1202903735/mapping-wilderness-trails-technology-people-disabilities)
